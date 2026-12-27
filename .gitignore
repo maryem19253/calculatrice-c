@@ -1,0 +1,6 @@
+calculatrice
+calculatrice.exe
+test_calculatrice
+test_calculatrice.exe
+*.o
+historique.txt

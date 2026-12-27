@@ -1,0 +1,44 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compiler Calculatrice",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-Wall",
+                "-Wextra",
+                "-std=c11",
+                "main.c",
+                "operations.c",
+                "avancees.c",
+                "historique.c",
+                "-o",
+                "calculatrice"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Compiler Tests Unitaires",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-Wall",
+                "-Wextra",
+                "-std=c11",
+                "operations.c",
+                "avancees.c",
+                "historique.c",
+                "test_calculatrice.c",
+                "-o",
+                "test_calculatrice"
+            ],
+            "group": "test",
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
