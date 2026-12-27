@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculatrice C11 Pro | Maryem Sahbeni</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-orb orb-1"></div>
+<div class="bg-orb orb-2"></div>
+<div class="bg-orb orb-3"></div>
+<main class="app">
+<section class="calc-card" aria-label="Calculatrice">
+<header class="card-header">
+<div class="brand">
+<span class="brand-badge">C11</span>
+<div><h1>Calculatrice Pro</h1><p class="subtitle">Logique C &middot; Newton-Raphson &middot; BigInt</p></div>
+</div>
+<button id="themeToggle" class="icon-btn" type="button" title="Changer de theme" aria-label="Changer de theme">&#9728;</button>
+</header>
+<div class="display-wrap">
+<div class="display-meta">
+<span id="algoBadge" class="algo-badge">Pr&ecirc;t</span>
+<span id="expression" class="expression">&nbsp;</span>
+</div>
+<div id="result" class="result" aria-live="polite">0</div>
+<div id="errorMsg" class="error-msg" role="alert"></div>
+</div>
+<div class="sci-grid">
+<button class="btn btn-sci" type="button" data-op="^" title="Puissance (a^n)">x<sup>y</sup></button>
+<button class="btn btn-sci" type="button" data-op="%" title="Modulo (entiers)">mod</button>
+<button class="btn btn-sci" type="button" data-action="sqrt" title="Racine carree (Newton-Raphson)">&radic;x</button>
+<button class="btn btn-sci" type="button" data-action="fact" title="Factorielle (0 a 20)">n!</button>
+<button class="btn btn-sci" type="button" data-action="ans" title="Dernier resultat">Ans</button>
+</div>
+<div class="key-grid">
+<button class="btn btn-util" type="button" data-action="clear">AC</button>
+<button class="btn btn-util" type="button" data-action="back" title="Effacer">&#9003;</button>
+<button class="btn btn-util" type="button" data-action="sign">&plusmn;</button>
+<button class="btn btn-op" type="button" data-op="/">&divide;</button>
+<button class="btn btn-num" type="button" data-num="7">7</button>
+<button class="btn btn-num" type="button" data-num="8">8</button>
+<button class="btn btn-num" type="button" data-num="9">9</button>
+<button class="btn btn-op" type="button" data-op="*">&times;</button>
+<button class="btn btn-num" type="button" data-num="4">4</button>
+<button class="btn btn-num" type="button" data-num="5">5</button>
+<button class="btn btn-num" type="button" data-num="6">6</button>
+<button class="btn btn-op" type="button" data-op="-">&minus;</button>
+<button class="btn btn-num" type="button" data-num="1">1</button>
+<button class="btn btn-num" type="button" data-num="2">2</button>
+<button class="btn btn-num" type="button" data-num="3">3</button>
+<button class="btn btn-op" type="button" data-op="+">+</button>
+<button class="btn btn-num span-2" type="button" data-num="0">0</button>
+<button class="btn btn-num" type="button" data-num=".">.</button>
+<button class="btn btn-eq" type="button" data-action="equals">=</button>
+</div>
+<footer class="card-footer">
+<span>Maryem Sahbeni</span>
+<a href="https://github.com/maryem19253/calculatrice-c" target="_blank" rel="noopener">Code source C &nearr;</a>
+</footer>
+</section>
+<aside class="history-card" aria-label="Historique des calculs">
+<header class="history-header">
+<h2>Historique <span id="histCount" class="count-pill">0/20</span></h2>
+<div class="history-actions">
+<button id="exportBtn" class="mini-btn" type="button" title="Exporter historique.txt">Export .txt</button>
+<button id="clearHistBtn" class="mini-btn danger" type="button" title="Effacer tout">Effacer</button>
+</div>
+</header>
+<ul id="historyList" class="history-list">
+<li class="history-empty">Aucun calcul pour le moment.</li>
+</ul>
+<div class="history-footer">Clavier : <code>0-9</code> <code>+ - * / ^ %</code> <code>Enter</code> <code>Esc</code> <code>Backspace</code></div>
+</aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
